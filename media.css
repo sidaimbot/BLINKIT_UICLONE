@@ -1,0 +1,68 @@
+@media only screen and (min-width:200px) and (max-width:575px) {
+    header{
+        align-items: stretch;
+        flex-direction: column;
+        padding: 10px;
+        gap: 15px;
+    }
+        .logo{
+            padding: 30px;
+        }
+        .headerAddress{
+        padding: 10px;
+    }
+    .header Address p{
+        font-size: 12px;
+    }
+    .headerleft{
+        justify-content: center;
+    }
+    .headerAddress{
+        font-size: 15px;
+    }
+    .searchBox button{
+        padding: 10px;
+    }
+    .headerBtn{
+        position: fixed;
+        bottom: 0;
+        justify-content: center;
+        width: 100%;
+        margin-right: 0;
+        background: white;
+    }
+    .bannerSection{
+        display: none;
+    }
+    .orderBanner{
+        flex-direction: column;
+        padding: 10px;
+    }
+    .categorySection{
+        display: grid;
+    grid-template-columns: repeat(4,1fr);
+    }
+    .productItem{
+        flex-basis: 48%;
+    }
+    .productRow{
+        padding: 0px 10px;
+    }
+    .productSection{
+        padding: 30px 10px;
+    }
+    .footer-mid-row1{
+        flex-direction: column;
+        padding: 10px;
+    }
+    .footer{
+        padding: 0;
+    }
+    .footer-mid-row3{
+        padding: 0px 10px 10px;
+    }
+    .footer-mid-row2{
+        flex-direction: column;
+        gap: 20px;
+    }
+}   
